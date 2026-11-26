@@ -1,0 +1,9 @@
+{
+  "id": "offline-diagrams",
+  "name": "Offline Diagrams",
+  "version": "0.1.0",
+  "minAppVersion": "1.8.0",
+  "description": "Create and edit diagrams (.drawio.svg, .drawio.png, .drawio) with a bundled editor that runs fully offline. Unofficial integration of the open-source draw.io editor; not affiliated with draw.io.",
+  "author": "Alexander Bartz",
+  "isDesktopOnly": false
+}

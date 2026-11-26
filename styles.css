@@ -1,0 +1,63 @@
+/* draw.io editor view */
+.drawio-view.view-content {
+	padding: 0;
+	overflow: hidden;
+}
+
+.drawio-iframe {
+	display: block;
+	width: 100%;
+	height: 100%;
+	border: none;
+	background: transparent;
+}
+
+.drawio-error {
+	padding: var(--size-4-6);
+	max-width: 40em;
+	color: var(--text-muted);
+}
+
+.drawio-settings-json {
+	width: 100%;
+	font-family: var(--font-monospace);
+	font-size: var(--font-ui-smaller);
+}
+
+/* Embedded diagrams: hint that they are editable, readable background in dark themes */
+.internal-embed[src$=".drawio.svg"] img,
+.internal-embed[src$=".drawio.png"] img,
+.internal-embed[src$=".dio.svg"] img,
+.internal-embed[src$=".dio.png"] img {
+	cursor: pointer;
+}
+
+body.theme-dark.drawio-embed-bg .internal-embed[src$=".drawio.svg"] img,
+body.theme-dark.drawio-embed-bg .internal-embed[src$=".drawio.png"] img,
+body.theme-dark.drawio-embed-bg .internal-embed[src$=".dio.svg"] img,
+body.theme-dark.drawio-embed-bg .internal-embed[src$=".dio.png"] img {
+	background: #ffffff;
+	border-radius: var(--radius-s);
+}
+
+/* "Edit in draw.io" button on embedded diagrams (appears on hover) */
+.internal-embed.drawio-embed {
+	position: relative;
+	display: inline-block;
+}
+
+.drawio-edit-button {
+	position: absolute;
+	top: var(--size-4-2);
+	right: var(--size-4-2);
+	z-index: 2;
+	opacity: 0;
+	transition: opacity 120ms ease-in-out;
+	background-color: var(--background-primary) !important;
+	box-shadow: var(--shadow-s);
+}
+
+.internal-embed.drawio-embed:hover .drawio-edit-button,
+.drawio-edit-button:focus-visible {
+	opacity: 1;
+}

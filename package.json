@@ -1,0 +1,25 @@
+{
+  "name": "obsidian-offline-diagrams",
+  "version": "0.1.0",
+  "description": "Obsidian plugin to create and edit draw.io-format diagrams with a fully bundled, offline editor",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "fetch-drawio": "node scripts/fetch-drawio.mjs",
+    "build": "tsc --noEmit && node esbuild.config.mjs production",
+    "dev": "node esbuild.config.mjs",
+    "install-vault": "node scripts/install.mjs",
+    "test:e2e": "node scripts/e2e.mjs",
+    "package": "npm run build && node scripts/package.mjs"
+  },
+  "license": "Apache-2.0",
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "builtin-modules": "^5.0.0",
+    "esbuild": "^0.28.0",
+    "fflate": "^0.8.2",
+    "obsidian": "^1.14.0",
+    "puppeteer-core": "^25.0.0",
+    "typescript": "^5.9.0"
+  }
+}

@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+test-vault/.obsidian/plugins/
+test-vault/.obsidian/workspace*.json
+.e2e/
+webapp/
+release/
